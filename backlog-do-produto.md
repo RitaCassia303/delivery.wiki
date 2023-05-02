@@ -5,7 +5,7 @@
 US01 | Eu como empregador desejo visualizar a avaliaçao dos produtos feitas pelos clientes e espero que me retorne todas as avaliaçoes. | 0
 US02 | Eu como empregador desejo manter os produtos que são ofertados. | 0
 US03 | Eu como funcionário da hamburgueria desejo visualizar os pedidos dos clientes e espero uma lista de todos os pedidos realizados. | 0
-US04 | Eu como empregador desejo manter os funcionarios e espero ver as informaçoes de todos os funcionarios. | 0
+US04 | Eu como gerente desejo manter os funcionarios e espero ver as informaçoes de todos os funcionarios. | 0
 US05 | Eu como cliente desejo visualizar o tempo de entrega dos meus pedidos. | 0
 US06 | Eu como gerente desejo visualizar o gerenciamento do caixa e espero visualizar todas as movimentaçoes do caixa. | 0
 US07 | Eu como cliente desejo poder visualizar o meu perfil e poder fazer alteraçoes. | 0
