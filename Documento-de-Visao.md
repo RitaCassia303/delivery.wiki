@@ -15,7 +15,7 @@ Este documento descreve os detalhes sobre as características do software a ser 
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-A forma como se dá o controle e gestão de entrega da hamburgueria, ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter  os dados relacionados dos pediodos da hamburgueria e informar propreitário .
+A forma como se dá o controle e gestão da hamburgueria, ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter  os dados relacionados dos pediodos da hamburgueria e informar propreitário .
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação e notificação dos pedidos e entregas.
 
