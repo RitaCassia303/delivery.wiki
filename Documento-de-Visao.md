@@ -3,7 +3,7 @@
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução delivery.
 ### 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento de delivery referente a hambugueria, 
-buscando uma solução em software para substituir um sistema de anotações em bloco de papel, sendo que, deve possuir como característica fundamental do controle dos pedidos.
+buscando uma solução em software para substituir um sistema de anotações em bloco de papel, sendo que, deve possuir como característica fundamental o controle dos pedidos.
 
 O software, a ser implementado, deve monitorar os processos de pedidos e entregas, mantendo os proprietário informados.
 
