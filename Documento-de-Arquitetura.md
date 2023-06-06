@@ -38,3 +38,4 @@ UC12  - Fazer login | Acessar funcionalidades do sistema.
 # 3. Visão Lógica
 ## 3.1 Classe
 
+![diagrama de classes delivery drawio](https://github.com/RitaCassia303/delivery/assets/127904122/9c7468d5-3fb2-4c2f-8a23-0730f7cd59f2)
