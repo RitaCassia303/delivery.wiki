@@ -50,8 +50,8 @@ Clientes | Clientes da hamburgueria. | Disponibilizar avaliaçao sobre os produt
 
 Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
 -- | -- | -- | -- | --
-Gerir a vida de trabaho dos colaboladores. | Alta | Manter o controle diário de entrada/saída dos pedidos e controlar o caixa | Método manual e ineficiente. | Exercer uma gerência mais eficiente , com o auxílio de um software com maior confiabilidade.
-Notificar  os responsáveis.  | Alta | Informar os responsáveis sobre entrada/saída de cada pedido | Os responsáveis recebem um SMS sobre o andamento do pedido. | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar o cardapio.
+Gerir a vida de trabaho da equipe | Alta | Manter o controle diário de entrada/saída dos pedidos e controlar o caixa | Método manual e ineficiente. | Exercer uma gerência mais eficiente , com o auxílio de um software com maior confiabilidade.
+Notificar  a equipe.  | Alta | Informar os responsáveis sobre entrada/saída de cada pedido | Os responsáveis recebem um SMS sobre o andamento do pedido. | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar o cardapio.
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
