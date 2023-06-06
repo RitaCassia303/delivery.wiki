@@ -12,7 +12,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 Ator | Descrição
 -- | --
-Gerente | O gerente irá manter os dados da hamburgeria, dos clientes e dos funcionarios.
+Adm (proprietário) | O adm irá manter os dados da hamburgeria, dos clientes e dos funcionarios.
 Cliente| O cliente irá registrar seu pedido e poderá consultar seus pedidos anteriores.
 Funcionário | O funcionário pode consultar os pedidos realizados e notifica sua entrada e saída
 Entregador | O entregador pode listar consulatar os pedidos entregue.
@@ -27,17 +27,18 @@ Entregador | O entregador pode listar consulatar os pedidos entregue.
 
 Caso de Uso | Descrição
 -- | --
-UC01 - Manter cliente | Criar, alterar ou deletar um cliente.
-UC02 - Registrar suspensões | Registrar cancelamento de um pedido .
-UC03 - Registrar notificação | Registrar notificação de um pedido.
-UC04 - Manter funcionário | Criar, alterar ou deletar um funcinário.
-UC05 - Consultar pedidos | Fazer a busca pelo o histórico de um pedido.
-UC06 - Visualizar número de pedidos  | Acessar o número de pedidos de realizado.
-UC7 - Dar avaliação | Adicionar avaliação dos pedidos.
-UC8 - Registrar entrada/saída | Registrar a hora de entrada e saída dos pedidos.
-UC9 - manter o entregador | Criar, altera ou deletar um cliente.
-UC10 - Manter o gerente| Criar, alterar ou deletar um gerente.
-UC11 - Fazer login | Acessar funcionalidades do sistema.
+UC01  - Manter cliente | Criar, alterar ou deletar um cliente.
+UC02  - Registrar cancelamento | Registrar cancelamento de um pedido .
+UC03  - Registrar notificação | Registrar notificação de um pedido.
+UC04  - Manter funcionário | Criar, alterar ou deletar um funcinário.
+UC05  - Consultar pedidos | Fazer a busca pelo o histórico de um pedido.
+UC06  - Visualizar número de pedidos  | Acessar o número de pedidos de realizado.
+UC07  - Dar avaliação | Adicionar avaliação dos pedidos.
+UC08  - Registrar entrada/saída | Registrar a hora de entrada e saída dos pedidos.
+UC09  - manter o entregador | Criar, altera ou deletar um cliente.
+UC10  - Manter o gerente| Criar, alterar ou deletar um gerente.
+UC11  - Vizualizar reclamações| Acessar o número de reclamações.
+UC12  - Fazer login | Acessar funcionalidades do sistema.
 
 <!--EndFragment-->
 </body>
