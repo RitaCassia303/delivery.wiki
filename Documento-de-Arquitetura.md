@@ -39,8 +39,6 @@ UC11  - Vizualizar reclamações| Acessar o número de reclamações.
 UC12  - Fazer login | Acessar funcionalidades do sistema.
 
 
-![diagrama de classes delivery drawio](https://github.com/RitaCassia303/delivery/assets/127904122/074a40c5-5995-4afe-8178-465e8fb28a30)
-
-# 3. Visão Lógica
-## 3.1 Classe
+3. Visão Lógica
+3.1 Classe
 
