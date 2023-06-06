@@ -5,10 +5,10 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 ## 2. Visão dos Casos de Uso
-![Diagrama sem nome drawio](https://github.com/RitaCassia303/delivery/assets/127904122/cc4153cd-4064-4e32-a751-2e2ee12d9743)
+![Diagrama sem nome drawio](https://github.com/RitaCassia303/delivery/assets/127904122/1ae683a2-4962-44bf-a0f5-920e8d2e93c8)
+
 ## 2.1 Atores de Casos de Uso
-<html><body>
-<!--StartFragment-->
+
 
 Ator | Descrição
 -- | --
@@ -22,8 +22,6 @@ Entregador | O entregador pode listar consulatar os pedidos entregue.
 </html>
 
 ##  2.2 Descrições de Casos de Uso
-<html><body>
-<!--StartFragment-->
 
 Caso de Uso | Descrição
 -- | --
@@ -40,13 +38,8 @@ UC10  - Manter o gerente| Criar, alterar ou deletar um gerente.
 UC11  - Vizualizar reclamações| Acessar o número de reclamações.
 UC12  - Fazer login | Acessar funcionalidades do sistema.
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 # 3. Visão Lógica
 ## 3.1 Classe
-![Cópia do Cópia do diagrama de classes delivery drawio](https://github.com/RitaCassia303/delivery/assets/127904122/7c625d66-1681-4267-befe-bc466998bdc0)
 
-
-![Diagrama sem nome drawio](https://github.com/RitaCassia303/delivery/assets/127904122/6612f787-f2ca-45f1-9df1-5702eaf2ea51)
