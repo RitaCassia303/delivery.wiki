@@ -15,7 +15,7 @@ Este documento descreve os detalhes sobre as características do software a ser 
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-A forma de como as demandas por entregas da hamburgueria tem aumentado, ocasiona um controle desregular dos pedidos realizados , em alguns casos, incapaz de manter os dados relacionados dos pediodos da hamburgueria e informar propreitário .
+A forma como se dá o controle e gestão de entrega da hamburgueria, ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter  os dados relacionados dos pediodos da hamburgueria e informar propreitário .
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação e notificação dos pedidos e entregas.
 
@@ -38,33 +38,20 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 3 Descrições da parte interessada e do usuário
 ## 3.1 Resumo da parte interessada
-<html>
-<body>
-<!--StartFragment-->
 
 Nome | Descrição | Responsabilidade
 -- | -- | --
-Equipe de desenvolvimento | Estudantes da Universidade de Brasília da disciplina de MDS. | Desenvolver e Implementar o software.
-Equipe de Gestão de Projeto | Estudantes da Universidade de Brasília da disciplina de GPP. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
-Clientes | Centro de Ensino Médio 01 do Gama. | Disponibilizar informações sobre os alunos .
+Equipe de desenvolvimento | Estudantes do Instituto Federal do Piauí. | Desenvolver e Implementar o software.
+Equipe de Gestão de Projeto | Estudantes do Instituto Federal do Piauí.| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
+Clientes | Clientes da hamburgueria. | Disponibilizar avaliaçao sobre os produtos .
 
-<!--EndFragment-->
-</body>
-</html>
 
 ### 3.2 Principais necessidades da parte interessada
-<html>
-<body>
-<!--StartFragment-->
 
 Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
 -- | -- | -- | -- | --
-Gerir a vida acadêmica dos alunos. | Alta | Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. | Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos. | Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.
-Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos | Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos. | Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.
-
-<!--EndFragment-->
-</body>
-</html>
+Gerir a vida dos funcionarios. | Alta | Manter o controle diário de entrada/saída  dos pedidos e controlar o caixa . | Exercer uma gerência mais eficiente , com o auxílio de um software com maior confiabilidade.
+Notificar  os responsáveis.  | Alta | Informar os responsáveis sobre entrada/saída de cada pedido | Os responsáveis recebem um SMS sobre o andamento do pedido. | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar o cardapio.
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
