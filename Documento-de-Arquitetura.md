@@ -15,11 +15,7 @@ Ator | Descrição
 Adm (proprietário) | O adm irá manter os dados da hamburgeria, dos clientes e dos funcionarios.
 Cliente| O cliente irá registrar seu pedido e poderá consultar seus pedidos anteriores.
 Funcionário | O funcionário pode consultar os pedidos realizados e notifica sua entrada e saída
-Entregador | O entregador pode listar consulatar os pedidos entregue.
-
-<!--EndFragment-->
-</body>
-</html>
+Entregador | O entregador pode listar consulatar os pedidos entregue
 
 ##  2.2 Descrições de Casos de Uso
 
@@ -39,6 +35,6 @@ UC11  - Vizualizar reclamações| Acessar o número de reclamações.
 UC12  - Fazer login | Acessar funcionalidades do sistema.
 
 
-3. Visão Lógica
-3.1 Classe
+# 3. Visão Lógica
+## 3.1 Classe
 
