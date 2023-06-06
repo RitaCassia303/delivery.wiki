@@ -44,3 +44,4 @@ UC12  - Fazer login | Acessar funcionalidades do sistema.
 ## 3.1 Classe
 
 ![diagrama de classes delivery drawio](https://github.com/RitaCassia303/delivery/assets/127904122/2f448148-12bc-47c2-a822-776f791b40df)
+![image](https://github.com/RitaCassia303/delivery/assets/127904122/5f2d49a1-f241-4c02-b611-b12553aaffbd)
